@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ooo:color-table xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svg="http://www.w3.org/2000/svg" xmlns:ooo="http://openoffice.org/2004/office">
+    <draw:color draw:name="Main color" draw:color="#66c1bf"/>
+    <draw:color draw:name="Color 1" draw:color="#9dc544"/>
+    <draw:color draw:name="Color 2" draw:color="#9ed6e3"/>
+    <draw:color draw:name="Color 3" draw:color="#423089"/>
+    <draw:color draw:name="Color 4" draw:color="#ed6e6c"/>
+    <draw:color draw:name="Color 5" draw:color="#797870"/>
+    <draw:color draw:name="Color 6" draw:color="#c4c0b3"/>
+    <draw:color draw:name="Black" draw:color="#000000"/>
+    <draw:color draw:name="White" draw:color="#ffffff"/>
+</ooo:color-table>
